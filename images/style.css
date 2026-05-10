@@ -1,0 +1,97 @@
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#07111d;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    background:#07111d;
+    padding:18px 0;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.nav-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.logo{
+    height:60px;
+    width:auto;
+    object-fit:contain;
+}
+
+.logo-text h2{
+    font-size:18px;
+    font-weight:700;
+    color:#fff;
+}
+
+.logo-text p{
+    color:#2ed6cf;
+    font-size:14px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:500;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:#2ed6cf;
+}
+
+.call-btn{
+    padding:16px 32px;
+    border-radius:16px;
+    background:#2ed6cf;
+    color:#fff;
+    text-decoration:none;
+    font-weight:700;
+}
